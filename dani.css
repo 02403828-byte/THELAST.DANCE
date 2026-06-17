@@ -1,0 +1,44 @@
+body{
+	background: url("../img/fonde.webp");
+	font-family: verdana;
+}
+
+div{
+width: 70%;
+background: white;
+margin: 15px auto;
+padding: 15px;
+border-radius: 20px;
+border: 1px solid #505454;
+}
+div:hover{
+	background: black;
+	color: white;
+}
+
+/*texto de caja inicio y pie centrado*/
+
+.inicio, .pie{
+text-align: center;
+}
+
+/*texto de caja principal debe tener texto justificado y con mayor interlineado*/
+
+.principal p{
+	text-align: justify;
+	line-height: 40px;
+}
+
+.boton-practica{
+
+	display: inline-block;
+	background-color:#111 ;
+	color: gray;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 18px;
+	padding: 12px 30px;
+	border-radius: 8px;
+	transition: background 0.3s;
+	min-width: 50px;
+}
